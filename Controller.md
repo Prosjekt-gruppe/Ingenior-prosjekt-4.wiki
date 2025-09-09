@@ -1,3 +1,14 @@
+## The controller idea
+The plan is for the controller is to have a remote interface to controll the drone.
+|Function|Use|
+|:-------:|:---|
+|Heading controll|Drone movement|
+|Roll/pitch controll|Drone movement|
+|Motor throtle|Motor strength controll|
+|Video|Dispaly drone camera video feed|
+|Gyroscope display|Remote drone status display|
+|Battery display|Remote drone status display|
+
 ## The first iteration of the GUI
 The data that the controller will need to show the following data that is gathered from the normal opperation of the drone.
 
