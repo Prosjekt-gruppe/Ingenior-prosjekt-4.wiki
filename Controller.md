@@ -1,5 +1,5 @@
 ## The controller idea
-The plan is for the controller is to have a remote interface to controll the drone.
+The plan is for the controller is to have a remote interface to controll the drone. The hardware is yet to be decided, but the tentative plan is to use a raspberry pi 4 with a 7' touch display with potensiometers with 3d printed parts as the controller.  
 |Function|Use|
 |:-------:|:---|
 |Heading controll|Drone movement|
