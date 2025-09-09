@@ -8,6 +8,11 @@ The plan is for the controller is to have a remote interface to controll the dro
 |Video|Dispaly drone camera video feed|
 |Gyroscope display|Remote drone status display|
 |Battery display|Remote drone status display|
+## Flow diagram of the controller unit
+<img width="600" height="420" alt="image" src="https://github.com/user-attachments/assets/39eac6ee-61c2-4114-9029-59b683ff6d10" />
+
+
+
 
 ## The first iteration of the GUI
 The data that the controller will need to show the following data that is gathered from the normal opperation of the drone.
